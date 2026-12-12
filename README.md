@@ -43,3 +43,5 @@ Contributions are welcome! If you have suggestions, improvements, or additional 
 ## Author
 
 Elsayed Elmandoh - NLP/LLM Engineer - [elsayedelmandoh.github.io](https://elsayedelmandoh.github.io/)
+
+![The automated EDA app running on the Titanic dataset](images/fig-0316-automated-eda.png)
