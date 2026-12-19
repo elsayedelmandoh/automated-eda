@@ -21,6 +21,8 @@ Developed an AutoEDA platform that streamlines the complete lifecycle of explora
 
 [Hosting](https://automatededa-4mjyeuzugvfft9uout9on7.streamlit.app/)
 
+Hugging Face: [automated_eda](https://huggingface.co/spaces/elsayedelmandoh/automated_eda) - the Space behind the demo.
+
 ## Features
 
 - Load data from CSV, Excel, TXT files, or SQL databases.
